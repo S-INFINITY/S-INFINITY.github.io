@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Samuel</title>
+  <meta name="description" content="Something is coming.">
+  <meta name="color-scheme" content="dark light">
+  <style>
+    :root { --bg: #0b0b0f; --fg: #ececf1; --muted: #8b8b98; --accent: #8b7cf6; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #fafafa; --fg: #16161d; --muted: #6b6b78; --accent: #6d5ce8; }
+    }
+    * { margin: 0; box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      display: grid; place-items: center; padding: 2rem;
+      background: var(--bg); color: var(--fg);
+      font: 400 1rem/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { text-align: center; max-width: 32rem; }
+    h1 { font-size: clamp(2.5rem, 8vw, 4rem); font-weight: 600; letter-spacing: -0.03em; }
+    h1 span { color: var(--accent); }
+    p { margin-top: 0.75rem; color: var(--muted); font-size: 1.125rem; }
+    .dot {
+      display: inline-block; width: 0.5rem; height: 0.5rem; margin-right: 0.5rem;
+      border-radius: 50%; background: var(--accent); vertical-align: middle;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse { 50% { opacity: 0.3; } }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
+    a { color: inherit; text-underline-offset: 0.2em; }
+    footer { margin-top: 2.5rem; font-size: 0.875rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Samuel<span>.</span></h1>
+    <p><span class="dot" aria-hidden="true"></span>Something is coming.</p>
+    <footer><a href="https://github.com/S-INFINITY">GitHub</a></footer>
+  </main>
+</body>
+</html>
